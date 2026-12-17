@@ -1,0 +1,123 @@
+{
+  "title": "Do Markets Know Sectors? Unsupervised Clustering of S&P 500 Stocks by Risk Behaviour",
+  "generated_utc": "2026-12-17T20:31:40+00:00",
+  "parameters": {
+    "universe_source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+    "benchmark": "SPY",
+    "end_date": "2026-10-30",
+    "window_start": "2023-10-31",
+    "window_end": "2026-10-30",
+    "history_start": "2023-09-01",
+    "download_start": "2019-11-01",
+    "secondary_window": [
+      "2020-01-01",
+      "2022-12-31"
+    ],
+    "days_per_year": 252,
+    "min_coverage": 0.9,
+    "ffill_limit": 2,
+    "prices": "adjusted close (auto_adjust=True)",
+    "returns": "simple, P_t/P_{t-1}-1",
+    "batch_size": 100,
+    "max_retries": 3,
+    "seed": 23
+  },
+  "window_first_session": "2023-10-31",
+  "window_last_session": "2026-10-30",
+  "n_sessions_main_window": 753,
+  "n_tickers_initial": 503,
+  "n_tickers_final": 495,
+  "excluded": {
+    "FDXF": "coverage 14.6% < 90% (first valid price 2026-05-27)",
+    "GEV": "coverage 86.6% < 90% (first valid price 2024-03-27)",
+    "HONA": "coverage 12.9% < 90% (first valid price 2026-06-15)",
+    "Q": "coverage 33.9% < 90% (first valid price 2025-10-27)",
+    "RDDT": "coverage 87.1% < 90% (first valid price 2024-03-21)",
+    "SNDK": "coverage 57.2% < 90% (first valid price 2025-02-13)",
+    "SOLV": "coverage 86.7% < 90% (first valid price 2024-03-26)",
+    "VYLR": "coverage 2.9% < 90% (first valid price 2026-10-01)"
+  },
+  "info_errors": [],
+  "units": {
+    "dividendYield_divisor": 100.0,
+    "debtToEquity_divisor": 100.0
+  },
+  "features": [
+    "vol_ann",
+    "downside_dev",
+    "max_drawdown",
+    "var_95",
+    "es_95",
+    "skewness",
+    "excess_kurtosis",
+    "beta",
+    "downside_beta",
+    "corr_mkt",
+    "idio_vol",
+    "mom_12_1",
+    "mom_6_1",
+    "ret_1m",
+    "autocorr_1",
+    "log_mcap",
+    "amihud_illiq",
+    "earnings_yield",
+    "book_to_market",
+    "debt_to_equity",
+    "roe",
+    "dividend_yield"
+  ],
+  "secondary_window": {
+    "n_sessions": 756,
+    "n_tickers": 485,
+    "excluded": {
+      "ABNB": "coverage 68.5% < 90% (first valid price 2020-12-10)",
+      "APP": "coverage 57.3% < 90% (first valid price 2021-04-15)",
+      "COIN": "coverage 57.4% < 90% (first valid price 2021-04-14)",
+      "CEG": "coverage 31.7% < 90% (first valid price 2022-01-19)",
+      "DASH": "coverage 68.7% < 90% (first valid price 2020-12-09)",
+      "EXE": "coverage 63.1% < 90% (first valid price 2021-02-10)",
+      "GEHC": "coverage 1.5% < 90% (first valid price 2022-12-15)",
+      "PLTR": "coverage 75.1% < 90% (first valid price 2020-09-30)",
+      "HOOD": "coverage 47.6% < 90% (first valid price 2021-07-29)",
+      "VLTO": "no price data on Yahoo Finance"
+    },
+    "features": [
+      "vol_ann",
+      "downside_dev",
+      "max_drawdown",
+      "var_95",
+      "es_95",
+      "skewness",
+      "excess_kurtosis",
+      "beta",
+      "downside_beta",
+      "corr_mkt",
+      "idio_vol",
+      "mom_12_1",
+      "mom_6_1",
+      "ret_1m",
+      "autocorr_1",
+      "amihud_illiq"
+    ]
+  },
+  "features_csv_sha256": "af658373ea1963a60523e089430b1a1ae87bacfd6f5a571b5de06fd2cdb2b7ca",
+  "versions": {
+    "python": "3.14.3",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "yfinance": "1.8.0"
+  },
+  "limitations": [
+    "Survivorship bias: only companies that are in the index today are included.",
+    "Time mismatch: fundamentals (.info) are a snapshot taken on the download date, not historical, while prices cover a 3-year window.",
+    "Banks and insurers: debt_to_equity is not comparable with other sectors and may be missing.",
+    "yfinance data quality: fundamentals may have missing or inconsistent values; they are left as NaN and reported.",
+    "ffill(limit=2): in gaps longer than 2 days the first 2 are filled and the rest stay NaN; returns on days without a real price are NaN.",
+    "No outliers have been removed and no winsorizing has been applied."
+  ],
+  "info_fetched_utc_range": [
+    "2026-11-30T16:10:53+00:00",
+    "2026-11-30T16:17:22+00:00"
+  ]
+}

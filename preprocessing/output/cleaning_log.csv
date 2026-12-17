@@ -1,0 +1,132 @@
+ticker,variable,before,after,reason
+BRK-B,book_to_market,930.5778674523971,0.6203852448114545,bookValue was per Class A share; divided by 1500 and by the Class B price
+ABBV,book_to_market,,-0.008965493396030703,negative equity: real value bookValue / currentPrice
+MO,book_to_market,,-0.01752982824177265,negative equity: real value bookValue / currentPrice
+AZO,book_to_market,,-0.04679034745532069,negative equity: real value bookValue / currentPrice
+BKNG,book_to_market,,-0.09350806046184268,negative equity: real value bookValue / currentPrice
+CAH,book_to_market,,-0.046395530885283226,negative equity: real value bookValue / currentPrice
+CLX,book_to_market,,-0.0029006395820196378,negative equity: real value bookValue / currentPrice
+CCI,book_to_market,,-0.0947704134267911,negative equity: real value bookValue / currentPrice
+DVA,book_to_market,,-0.05730178242163492,negative equity: real value bookValue / currentPrice
+DELL,book_to_market,,-0.002172465960665658,negative equity: real value bookValue / currentPrice
+DPZ,book_to_market,,-0.3451557341753983,negative equity: real value bookValue / currentPrice
+FICO,book_to_market,,-0.25696594866411804,negative equity: real value bookValue / currentPrice
+IT,book_to_market,,-0.002957456045148687,negative equity: real value bookValue / currentPrice
+GDDY,book_to_market,,-0.01093133005874988,negative equity: real value bookValue / currentPrice
+HCA,book_to_market,,-0.07685176824680211,negative equity: real value bookValue / currentPrice
+HLT,book_to_market,,-0.08046778211917825,negative equity: real value bookValue / currentPrice
+IRM,book_to_market,,-0.04363125877398222,negative equity: real value bookValue / currentPrice
+LVS,book_to_market,,-0.013964135826020605,negative equity: real value bookValue / currentPrice
+LOW,book_to_market,,-0.04798353217946564,negative equity: real value bookValue / currentPrice
+MAR,book_to_market,,-0.04703393375805314,negative equity: real value bookValue / currentPrice
+MAS,book_to_market,,-0.026798892988929887,negative equity: real value bookValue / currentPrice
+MCD,book_to_market,,-0.0017392549117847046,negative equity: real value bookValue / currentPrice
+MCK,book_to_market,,-0.0321811647105071,negative equity: real value bookValue / currentPrice
+MSCI,book_to_market,,-0.0658527040776395,negative equity: real value bookValue / currentPrice
+ORLY,book_to_market,,-0.027258436386501782,negative equity: real value bookValue / currentPrice
+OTIS,book_to_market,,-0.18141694225387942,negative equity: real value bookValue / currentPrice
+PM,book_to_market,,-0.027542189528342708,negative equity: real value bookValue / currentPrice
+SBAC,book_to_market,,-0.259082260772244,negative equity: real value bookValue / currentPrice
+SBUX,book_to_market,,-0.061829044117647065,negative equity: real value bookValue / currentPrice
+TDG,book_to_market,,-0.15567016002616837,negative equity: real value bookValue / currentPrice
+VRSN,book_to_market,,-0.07965311042234119,negative equity: real value bookValue / currentPrice
+VRSK,book_to_market,,-0.04293768545994066,negative equity: real value bookValue / currentPrice
+WYNN,book_to_market,,-0.024397973196304868,negative equity: real value bookValue / currentPrice
+YUM,book_to_market,,-0.13921759203012998,negative equity: real value bookValue / currentPrice
+CLX,roe,5.34363,,negative equity: ROE not meaningful (filled with median below)
+DVA,roe,0.96790004,,negative equity: ROE not meaningful (filled with median below)
+IT,roe,3.65755,,negative equity: ROE not meaningful (filled with median below)
+LVS,roe,2.07078,,negative equity: ROE not meaningful (filled with median below)
+ABBV,roe,,0.16843,negative equity: filled with median (0.1684)
+MO,roe,,0.16843,negative equity: filled with median (0.1684)
+AZO,roe,,0.16843,negative equity: filled with median (0.1684)
+BA,roe,,0.16843,missing in Yahoo: filled with median (0.1684)
+BKNG,roe,,0.16843,negative equity: filled with median (0.1684)
+CAH,roe,,0.16843,negative equity: filled with median (0.1684)
+CLX,roe,,0.16843,negative equity: filled with median (0.1684)
+CCI,roe,,0.16843,negative equity: filled with median (0.1684)
+DVA,roe,,0.16843,negative equity: filled with median (0.1684)
+DELL,roe,,0.16843,negative equity: filled with median (0.1684)
+DPZ,roe,,0.16843,negative equity: filled with median (0.1684)
+FICO,roe,,0.16843,negative equity: filled with median (0.1684)
+FERG,roe,,0.16843,missing in Yahoo: filled with median (0.1684)
+FISV,roe,,0.16843,missing in Yahoo: filled with median (0.1684)
+IT,roe,,0.16843,negative equity: filled with median (0.1684)
+GDDY,roe,,0.16843,negative equity: filled with median (0.1684)
+HCA,roe,,0.16843,negative equity: filled with median (0.1684)
+HLT,roe,,0.16843,negative equity: filled with median (0.1684)
+IRM,roe,,0.16843,negative equity: filled with median (0.1684)
+LVS,roe,,0.16843,negative equity: filled with median (0.1684)
+LOW,roe,,0.16843,negative equity: filled with median (0.1684)
+MAR,roe,,0.16843,negative equity: filled with median (0.1684)
+MAS,roe,,0.16843,negative equity: filled with median (0.1684)
+MCD,roe,,0.16843,negative equity: filled with median (0.1684)
+MCK,roe,,0.16843,negative equity: filled with median (0.1684)
+MDT,roe,,0.16843,missing in Yahoo: filled with median (0.1684)
+MTD,roe,,0.16843,missing in Yahoo: filled with median (0.1684)
+MSCI,roe,,0.16843,negative equity: filled with median (0.1684)
+ORLY,roe,,0.16843,negative equity: filled with median (0.1684)
+OTIS,roe,,0.16843,negative equity: filled with median (0.1684)
+PM,roe,,0.16843,negative equity: filled with median (0.1684)
+SBAC,roe,,0.16843,negative equity: filled with median (0.1684)
+SBUX,roe,,0.16843,negative equity: filled with median (0.1684)
+TDG,roe,,0.16843,negative equity: filled with median (0.1684)
+VRSN,roe,,0.16843,negative equity: filled with median (0.1684)
+VRSK,roe,,0.16843,negative equity: filled with median (0.1684)
+WYNN,roe,,0.16843,negative equity: filled with median (0.1684)
+YUM,roe,,0.16843,negative equity: filled with median (0.1684)
+FISV,earnings_yield,,0.04303753193273278,missing in Yahoo: filled with median (0.0430)
+ABBV,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+ANET,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+AZO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+BAC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+BNY,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+BKNG,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+COF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+CAH,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+C,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+CFG,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+CLX,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+CCI,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+DVA,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+DELL,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+DPZ,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+FICO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+FITB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+FISV,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+IT,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+GDDY,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+HCA,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+HLT,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+HBAN,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+ISRG,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+IRM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+JPM,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+KEY,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+LVS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+LOW,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MTB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+MAR,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MAS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MCD,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MCK,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+MSCI,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+NTRS,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+ORLY,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+OTIS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+PM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+PNC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+RF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+SBAC,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+SBUX,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+STT,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+SYF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+TDG,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+TFC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+USB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+VRSN,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+VRSK,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+WFC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+WYNN,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
+YUM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
