@@ -1,0 +1,4 @@
+# Python bytecode and notebook autosaves
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

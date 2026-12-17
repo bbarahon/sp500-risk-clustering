@@ -1,0 +1,23 @@
+feature,decision,covered_by,spearman_with_it,reason
+vol_ann,keep,,,highest |rho| with another kept feature: 0.79 (max_drawdown)
+downside_dev,drop,vol_ann,0.9833744590500652,volatility of the bad days only; almost the same ranking as total volatility
+max_drawdown,keep,,,highest |rho| with another kept feature: 0.79 (vol_ann)
+var_95,drop,vol_ann,0.9609224890721683,a typical bad day (5 % quantile); in practice a rescaled volatility
+es_95,drop,vol_ann,0.9764755293740515,average of the worst 5 % days; again driven by overall volatility
+skewness,keep,,,highest |rho| with another kept feature: 0.35 (beta)
+excess_kurtosis,keep,,,highest |rho| with another kept feature: 0.41 (vol_ann)
+beta,keep,,,highest |rho| with another kept feature: 0.74 (vol_ann)
+downside_beta,drop,beta,0.9459099534788004,beta measured on falling days only; nearly identical to beta
+corr_mkt,drop,beta,0.8888313502624856,how tightly the stock follows the market; beta already captures it
+idio_vol,drop,vol_ann,0.9597642081601073,volatility not explained by the market; for most stocks that is most of the volatility
+mom_12_1,keep,,,highest |rho| with another kept feature: 0.53 (mom_6_1)
+mom_6_1,keep,,,highest |rho| with another kept feature: 0.53 (mom_12_1)
+ret_1m,keep,,,highest |rho| with another kept feature: 0.54 (beta)
+autocorr_1,keep,,,highest |rho| with another kept feature: 0.12 (log_mcap)
+log_mcap,keep,,,highest |rho| with another kept feature: 0.31 (book_to_market)
+amihud_illiq,drop,log_mcap,-0.9182247937612914,"illiquidity; big companies are the liquid ones, so it mirrors size"
+earnings_yield,keep,,,highest |rho| with another kept feature: 0.33 (book_to_market)
+book_to_market,keep,,,highest |rho| with another kept feature: 0.60 (roe)
+debt_to_equity,keep,,,highest |rho| with another kept feature: 0.32 (book_to_market)
+roe,keep,,,highest |rho| with another kept feature: 0.60 (book_to_market)
+dividend_yield,keep,,,highest |rho| with another kept feature: 0.46 (vol_ann)

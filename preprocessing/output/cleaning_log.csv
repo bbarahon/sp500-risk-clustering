@@ -80,53 +80,53 @@ ABBV,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set
 MO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 ANET,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 AZO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-BAC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-BNY,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+BAC,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+BNY,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 BKNG,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-COF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+COF,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 CAH,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-C,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-CFG,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+C,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+CFG,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 CLX,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 CCI,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 DVA,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 DELL,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 DPZ,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 FICO,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-FITB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-FISV,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+FITB,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+FISV,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 IT,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 GDDY,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 HCA,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 HLT,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-HBAN,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+HBAN,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 ISRG,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 IRM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-JPM,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-KEY,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+JPM,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+KEY,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 LVS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 LOW,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-MTB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+MTB,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 MAR,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 MAS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 MCD,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 MCK,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 MSCI,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-NTRS,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+NTRS,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 ORLY,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 OTIS,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 PM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-PNC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-RF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+PNC,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+RF,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 SBAC,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 SBUX,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-STT,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-SYF,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+STT,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+SYF,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 TDG,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-TFC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
-USB,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+TFC,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
+USB,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 VRSN,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 VRSK,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
-WFC,debt_to_equity,,0.73452,bank / financial: filled with median (0.735)
+WFC,debt_to_equity,,0.73452,missing in Yahoo: filled with median (0.735)
 WYNN,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"
 YUM,debt_to_equity,,8.306042000000028,"negative equity: very high leverage, set to p99 (8.306)"

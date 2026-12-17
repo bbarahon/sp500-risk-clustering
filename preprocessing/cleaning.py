@@ -37,7 +37,6 @@ HERE = Path(__file__).resolve().parent                     # .../preprocessing
 CREATION_DATA = HERE.parent / "creation" / "data"          # where the original dataset lives
 FEATURES_CSV = CREATION_DATA / "raw datasets" / "features.csv"            # the 22 features
 FUNDAMENTALS_CSV = CREATION_DATA / "raw datasets" / "fundamentals_raw.csv"  # raw Yahoo fields
-CONSTITUENTS_CSV = CREATION_DATA / "raw" / "constituents.csv"             # name + sector of each ticker
 OUT = HERE / "output"                                      # our results go here
 
 # =============================================================================
@@ -72,7 +71,6 @@ def main() -> None:
     # touch would no longer be identical to the original.
     feats = pd.read_csv(FEATURES_CSV, index_col="ticker", float_precision="round_trip")
     fund = pd.read_csv(FUNDAMENTALS_CSV, index_col="ticker")     # bookValue, price, etc.
-    sector = pd.read_csv(CONSTITUENTS_CSV, index_col="ticker")["gics_sector"]  # only used to label banks in the log
     df = feats.copy()  # we work on a copy so the original table stays untouched
 
     # Which companies have negative (or zero) equity? That happens when a company has more
@@ -131,9 +129,11 @@ def main() -> None:
     #     the top of the distribution. We use the 99th percentile instead of the raw max
     #     (26, which is a single company, MTD), because putting 33 companies at that
     #     extreme would make them dominate every distance in the clustering.
-    #   * Banks: for them this ratio isn't comparable with other sectors (borrowing is
-    #     their business), so we give them a neutral value: the median.
-    #   * Everyone else: Yahoo just didn't have the number -> median as well.
+    #   * Everyone else: Yahoo just didn't report the number (this happens a lot with banks,
+    #     where borrowing is the business itself and the ratio isn't really comparable).
+    #     They get a neutral value: the median.
+    # No sector information is used here: the only thing that decides the value is whether
+    # the company's equity is negative or not.
     # Both reference values are calculated BEFORE filling anything, from real data only.
     # -------------------------------------------------------------------------
     de_obs = df["debt_to_equity"].dropna()           # only the values Yahoo actually gave us
@@ -146,8 +146,6 @@ def main() -> None:
         if neg_equity[t]:
             set_value(df, t, "debt_to_equity", de_high,
                       f"negative equity: very high leverage, set to p{DE_NEG_EQUITY_PCT * 100:.0f} ({de_high:.3f})")
-        elif sector.get(t) == "Financials":
-            set_value(df, t, "debt_to_equity", de_med, f"bank / financial: filled with median ({de_med:.3f})")
         else:
             set_value(df, t, "debt_to_equity", de_med, f"missing in Yahoo: filled with median ({de_med:.3f})")
 

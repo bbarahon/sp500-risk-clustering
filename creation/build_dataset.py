@@ -67,11 +67,13 @@ np.random.seed(SEED)
 # =============================================================================
 # PATHS
 # Everything is relative to the folder this script lives in.
-# data/raw/ holds the downloads (our cache); data/ holds the final outputs.
+# data/raw/ holds the downloads (our cache) plus constituents, returns and metadata;
+# data/raw datasets/ holds the feature tables; data/ itself only keeps the quality report.
 # =============================================================================
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
-RAW = DATA / "raw"
+RAW = DATA / "raw"                     # downloads cache + constituents, returns and metadata
+DATASETS = DATA / "raw datasets"       # the feature tables (features.csv and friends)
 PRICES_PQ = RAW / "prices.parquet"
 VOLUME_PQ = RAW / "volume.parquet"
 INFO_JSON = RAW / "info.json"
@@ -543,6 +545,7 @@ def write_report(path, *, n_initial, excluded, feats, spy, units, constituents,
 def main() -> None:
     t0 = time.time()
     DATA.mkdir(exist_ok=True)
+    DATASETS.mkdir(exist_ok=True)
     RAW.mkdir(exist_ok=True)
 
     # 1. Universe: today's S&P 500 list
@@ -585,25 +588,25 @@ def main() -> None:
 
     # 6. Outputs
     # features.csv is the main deliverable; its hash lets us check that reruns give the same file
-    feats.to_csv(DATA / "features.csv", float_format=None)
-    features_sha = hashlib.sha256((DATA / "features.csv").read_bytes()).hexdigest()
+    feats.to_csv(DATASETS / "features.csv", float_format=None)
+    features_sha = hashlib.sha256((DATASETS / "features.csv").read_bytes()).hexdigest()
 
     # Daily returns of the main window (handy later for correlation-based distances)
     R_main = rets.loc[WINDOW_START:WINDOW_END, kept].astype("float64")
     R_main.index.name = "date"
-    R_main.to_parquet(DATA / "returns.parquet")
+    R_main.to_parquet(RAW / "returns.parquet")
 
     # Name and sector of each ticker, kept apart so they don't sneak into the clustering
     cons_out = (cons.set_index("ticker").loc[kept, ["name", "gics_sector", "gics_sub_industry"]]
                 .reset_index())
-    cons_out.to_csv(DATA / "constituents.csv", index=False)
+    cons_out.to_csv(RAW / "constituents.csv", index=False)
 
     # Raw fundamentals (the 11 fields we read), so how to clean them is left up to the user
     fund_raw = pd.DataFrame.from_dict(
         {t: {f: F._num(info.get(t, {}), f) for f in INFO_FIELDS} for t in kept}, orient="index"
     ).astype("float64")
     fund_raw.index.name = "ticker"
-    fund_raw.to_csv(DATA / "fundamentals_raw.csv")
+    fund_raw.to_csv(DATASETS / "fundamentals_raw.csv")
 
     # Secondary window (2020–2022): price/volume features only, since fundamentals aren't historical
     sec_info = None
@@ -612,7 +615,7 @@ def main() -> None:
         sf = compute_price_block(sec_kept, filled, vol, rets, SECONDARY_START, SECONDARY_END)
         sf = sf[[c for c in F.ALL_FEATURES if c in F.PRICE_FEATURES]].astype("float64")
         sf.index.name = "ticker"
-        sf.to_csv(DATA / "features_2020_2022.csv")
+        sf.to_csv(DATASETS / "features_2020_2022.csv")
         sec_info = {"n_sessions": sec_n, "n_kept": len(sec_kept), "excluded": sec_excl}
         log.info("Secondary window: %d tickers, %d excluded", len(sec_kept), len(sec_excl))
 
@@ -666,7 +669,7 @@ def main() -> None:
             max((info[t].get("_fetched_utc", "") for t in kept), default=None),
         ],
     }
-    (DATA / "metadata.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False, default=str),
+    (RAW / "metadata.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False, default=str),
                                         encoding="utf-8")
 
     # And finally, the quality report
