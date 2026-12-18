@@ -1,0 +1,28 @@
+algorithm,detail,result
+Lloyd k=2,identical labels to scikit-learn,PASS
+Lloyd k=2,identical labels to scikit-learn,PASS
+Lloyd k=2,identical labels to scikit-learn,PASS
+Lloyd k=4,identical labels to scikit-learn,PASS
+Lloyd k=4,identical labels to scikit-learn,PASS
+Lloyd k=4,identical labels to scikit-learn,PASS
+Lloyd k=7,identical labels to scikit-learn,PASS
+Lloyd k=7,identical labels to scikit-learn,PASS
+Lloyd k=7,identical labels to scikit-learn,PASS
+MacQueen k=2,"centroids = cluster means, every stock at its closest centroid",PASS
+MacQueen k=4,"centroids = cluster means, every stock at its closest centroid",PASS
+MacQueen k=7,"centroids = cluster means, every stock at its closest centroid",PASS
+Transfer k=2,best possible single move changes J by 0.0e+00,PASS
+Transfer k=4,best possible single move changes J by 0.0e+00,PASS
+Transfer k=7,best possible single move changes J by 0.0e+00,PASS
+PAM k=2,best possible single swap changes the cost by 0.0e+00,PASS
+PAM k=4,best possible single swap changes the cost by 0.0e+00,PASS
+PAM k=7,best possible single swap changes the cost by 0.0e+00,PASS
+PAM (info),found the global optimum in 48/60 subsets of 30 stocks,INFO
+EM full k=2,"ln L: ours -8414.534, scikit-learn -8414.534",PASS
+EM full k=4,"ln L: ours -7660.170, scikit-learn -7660.170",PASS
+EM tied k=2,"ln L: ours -9012.319, scikit-learn -9012.319",PASS
+EM tied k=4,"ln L: ours -8720.653, scikit-learn -8720.653",PASS
+EM diag k=2,"ln L: ours -9835.747, scikit-learn -9835.747",PASS
+EM diag k=4,"ln L: ours -9158.940, scikit-learn -9158.940",PASS
+EM spherical k=2,"ln L: ours -10025.129, scikit-learn -10025.129",PASS
+EM spherical k=4,"ln L: ours -9674.571, scikit-learn -9674.571",PASS

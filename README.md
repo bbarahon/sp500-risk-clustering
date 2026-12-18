@@ -18,7 +18,8 @@ never modifies it.
 | `creation/` | Downloads the data and builds 22 risk features per stock | `creation/data/raw datasets/features.csv` |
 | `preprocessing/` | Fixes wrong values, fills gaps, transforms, scales and selects 15 features | `preprocessing/output/features_selected.csv` |
 | `eda/` | Two notebooks to understand the data before and after preprocessing, plus the outlier analysis | figures in `eda/figures/`, `preprocessing/output/outlier_flags.csv` |
-| *(next)* | Clustering and, at the end, validation against the sectors | — |
+| `clustering/` | Main notebook (`clustering.ipynb`): hierarchical (5 linkages), partitional (k-means Lloyd and MacQueen, variance criterion) and probabilistic (EM, compared with k-means and k-medoids), with the algorithms written by hand and checked against scikit-learn. Its figures show the stocks without the outliers; `clustering_with_outliers.ipynb` draws the same figures with all 495 | `clustering/output/cluster_labels.csv`, figures in `clustering/figures/` (and `figures/with_outliers/`) |
+| *(next)* | Stability, cluster interpretation and, at the end, validation against the sectors | — |
 
 ## Running everything, in order
 
@@ -34,6 +35,11 @@ python preprocessing/select_features.py   # 22 -> 15 features, dropping the redu
 Then open the notebooks in `eda/`: `eda_initial.ipynb` (the raw, cleaned data) and
 `eda_transformed.ipynb` (PCA, cluster tendency, feature selection, glyphs and outliers). The second
 one also writes `preprocessing/output/outlier_flags.csv`.
+
+Then run `clustering/clustering.ipynb` (about 3–8 minutes). It fits every method (k = 2–10, and up
+to 16 for the partitional methods), with and without the outliers, and saves every solution in
+`clustering/output/`. `clustering/clustering_with_outliers.ipynb` runs the same code and only adds
+the figures with all 495 stocks.
 
 Each script leaves a log next to its output explaining every decision: `cleaning_log.csv`,
 `transform_log.csv` and `selection_log.csv`.
@@ -51,6 +57,17 @@ Each script leaves a log next to its output explaining every decision: `cleaning
     of clusters with internal criteria (silhouette, BIC, stability).
   - 49 stocks (10 %) are multivariate outliers according to both robust Mahalanobis and Isolation
     Forest. They are flagged, not removed: run the clustering with and without them.
+
+- **Clustering**: done (`clustering/clustering.ipynb`). Every non-degenerate method splits the
+  stocks first by risk level (volatility, beta, drawdown); beyond that the structure is weak
+  (no silhouette above 0.2). Ward cuts at k = 4 (defensive, aggressive, crash-prone, leveraged);
+  the partitional methods are fixed at k = 13 for a fine-grained map of risk styles; EM's BIC picks
+  a diagonal mixture (k = 6 without the outliers), drawn as 1-SD ellipses next to k-means and
+  k-medoids at the same k. Every method runs with and without the 49 outliers and the tables report
+  both, but the figures show only the version without them, which is easier to read; the figures
+  with the outliers are in `clustering/clustering_with_outliers.ipynb`.
+  Single, average and centroid linkage chain into one giant cluster. k-medoids is the method least
+  affected by the outliers.
 
 ## Ground rules
 
