@@ -1,0 +1,12 @@
+gics_sector,1,2,3,4
+Communication Services,6,5,5,1
+Consumer Discretionary,8,12,8,15
+Consumer Staples,14,4,3,8
+Energy,19,1,0,1
+Financials,58,6,3,4
+Health Care,23,7,15,8
+Industrials,33,26,11,10
+Information Technology,4,35,12,4
+Materials,18,1,0,1
+Real Estate,22,1,1,3
+Utilities,25,2,2,1

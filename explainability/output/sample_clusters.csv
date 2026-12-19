@@ -1,0 +1,21 @@
+id,Ward k=4 (all stocks),EM k=9 (all stocks),Ward k=4 (no outliers),EM k=6 (no outliers)
+S01,1,6,1,4
+S02,3,3,3,3
+S03,3,2,3,2
+S04,2,2,2,2
+S05,3,3,outlier,outlier
+S06,1,4,1,4
+S07,1,6,1,1
+S08,1,2,outlier,outlier
+S09,2,7,2,3
+S10,1,1,1,1
+S11,1,9,1,6
+S12,1,5,1,4
+S13,4,5,4,4
+S14,1,1,1,1
+S15,4,8,4,5
+S16,1,4,1,1
+S17,2,3,outlier,outlier
+S18,2,7,2,3
+S19,1,6,1,1
+S20,1,9,1,6

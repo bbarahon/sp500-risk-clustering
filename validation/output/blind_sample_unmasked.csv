@@ -1,0 +1,21 @@
+id,ticker,gics_sector,Ward k=4 (all stocks),EM k=9 (all stocks),Ward k=4 (no outliers),EM k=6 (no outliers)
+S01,AVY,Materials,1,6,1,4
+S02,AXON,Industrials,3,3,3,3
+S03,BAX,Health Care,3,2,3,2
+S04,BBY,Consumer Discretionary,2,2,2,2
+S05,CHTR,Communication Services,3,3,outlier,outlier
+S06,CSCO,Information Technology,1,4,1,4
+S07,FTV,Industrials,1,6,1,1
+S08,GIS,Consumer Staples,1,2,outlier,outlier
+S09,GLW,Information Technology,2,7,2,3
+S10,HRL,Consumer Staples,1,1,1,1
+S11,LNT,Utilities,1,9,1,6
+S12,MNST,Consumer Staples,1,5,1,4
+S13,MSI,Information Technology,4,5,4,4
+S14,MTB,Financials,1,1,1,1
+S15,MTD,Health Care,4,8,4,5
+S16,NDSN,Industrials,1,4,1,1
+S17,PANW,Information Technology,2,3,outlier,outlier
+S18,QCOM,Information Technology,2,7,2,3
+S19,STE,Health Care,1,6,1,1
+S20,XEL,Utilities,1,9,1,6

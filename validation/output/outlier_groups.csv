@@ -1,0 +1,9 @@
+,value
+n_outliers,49.0
+dist_outlier_outlier,8.061301019884066
+dist_outlier_regular,7.098086628452185
+dist_regular_regular,4.817272586353896
+silhouette_as_one_group,-0.1189585748420594
+share_negative_silhouette,0.9795918367346939
+nn_is_outlier,0.40816326530612246
+nn_is_outlier_by_chance,0.09716599190283401
